@@ -1,0 +1,25 @@
+# Environment & secret files
+.env
+.env.local
+.env.*.local
+app/config.local.js
+
+# Local runtime overrides & audit logs
+data/processed/titik_pm_sppg_overrides.json
+data/processed/users_overrides.json
+data/processed/users_local.json
+data/processed/audit_log.json
+data/processed/.sessions.json
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

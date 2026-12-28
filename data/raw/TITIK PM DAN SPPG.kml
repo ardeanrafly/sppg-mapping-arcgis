@@ -1,0 +1,3244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1cSNe1ir2FgMrYRf2y17dj7II8oFc2M8E">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>TITIK PM DAN SPPG</name>
+	<visibility>0</visibility>
+	<Schema name="__managed_schema" id="__managed_schema">
+		<SimpleField type="int" name="190C96FA723FA9B5A267">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="1B1069AE1B3F09628DBD">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="1C353CE8053EF40529BA">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="12F7F67A633EC51C4F62">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="15D6AEF11B3EC51B34B3">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="177DC39E293EC4D48E74">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="17DA8193753EC4ADE7CD">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="08CCF939113E1FE69F50">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="1D9D95384B3E1FDE946B">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="07DB20B7873E1FCFAA64">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="09EB3EC31B3E1FB84BB1">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="0407D6B3E33E1FA2890B">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="194A1037123E1F9A401D">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="12C28648C03E1F982A22">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="103DD442F53E1F974135">
+			<displayName>Akurasi (m)</displayName>
+		</SimpleField>
+	</Schema>
+	<gx:CascadingStyle kml:id="__managed_style_02E3FB291B43F19E9407_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=d32f2f&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2E11A829D943F19E9408_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=f57c00&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_2E11A829D943F19E9408">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_2E11A829D943F19E9408_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2E11A829D943F19E9408_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_09F28DF5CD43F19E9408_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_026F49439C43F19E93FF_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0A0ECA956143F19E940C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0A0ECA956143F19E940C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0A0ECA956143F19E940C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_3AB91E42F943F19E9408_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ab47bc&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2E11A829D943F19E9408_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=f57c00&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_3AB91E42F943F19E9408">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_3AB91E42F943F19E9408_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_3AB91E42F943F19E9408_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_026F49439C43F19E93FF">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_026F49439C43F19E93FF_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_026F49439C43F19E93FF_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1BA05ABF9F43F19E9406_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_101A31D3FB43F19E9408_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_02B350E3E643F19E9401_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=00796b&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0C0EDC3CBA43F19E9406">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0C0EDC3CBA43F19E9406_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0C0EDC3CBA43F19E9406_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_101A31D3FB43F19E9408_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0A0ECA956143F19E940C_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_15B4FA3E0243F19E940B">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_15B4FA3E0243F19E940B_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_15B4FA3E0243F19E940B_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_101A31D3FB43F19E9408">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_101A31D3FB43F19E9408_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_101A31D3FB43F19E9408_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_15B4FA3E0243F19E940B_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ab47bc&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_03A862377D43F19E9409_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=42a5f5&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_03A862377D43F19E9409_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=42a5f5&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_03A862377D43F19E9409">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_03A862377D43F19E9409_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_03A862377D43F19E9409_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0F2BCAD32643F19E9403_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=8d6e63&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<gx:displayMode>card</gx:displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0F2BCAD32643F19E9403">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0F2BCAD32643F19E9403_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0F2BCAD32643F19E9403_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0B4508229543F19E940B_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=8d6e63&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2FDFE77C5843F19E9404_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=f57c00&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_3AB91E42F943F19E9408_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ab47bc&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0B4508229543F19E940B">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0B4508229543F19E940B_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0B4508229543F19E940B_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_2FDFE77C5843F19E9404_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=f57c00&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1721B66B6143F19E9404">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1721B66B6143F19E9404_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1721B66B6143F19E9404_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_2FDFE77C5843F19E9404">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_2FDFE77C5843F19E9404_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2FDFE77C5843F19E9404_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0C0EDC3CBA43F19E9406_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_09F28DF5CD43F19E9408">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_09F28DF5CD43F19E9408_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_09F28DF5CD43F19E9408_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0F2BCAD32643F19E9403_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=8d6e63&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<gx:displayMode>card</gx:displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1BA05ABF9F43F19E9406_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0B4508229543F19E940B_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=8d6e63&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0C0EDC3CBA43F19E9406_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1BA05ABF9F43F19E9406">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1BA05ABF9F43F19E9406_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1BA05ABF9F43F19E9406_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_07DDE2BB8E43F19E9404">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_07DDE2BB8E43F19E9404_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_07DDE2BB8E43F19E9404_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_07DDE2BB8E43F19E9404_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<gx:displayMode>card</gx:displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_026F49439C43F19E93FF_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_02E3FB291B43F19E9407_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=d32f2f&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_02B350E3E643F19E9401">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_02B350E3E643F19E9401_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_02B350E3E643F19E9401_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_09F28DF5CD43F19E9408_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1721B66B6143F19E9404_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_02B350E3E643F19E9401_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=00796b&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_07DDE2BB8E43F19E9404_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<gx:displayMode>card</gx:displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0A0ECA956143F19E940C_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1721B66B6143F19E9404_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_19769B5DD243F19E940C_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_15B4FA3E0243F19E940B_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ab47bc&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_02E3FB291B43F19E9407">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_02E3FB291B43F19E9407_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_02E3FB291B43F19E9407_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_19769B5DD243F19E940C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_19769B5DD243F19E940C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_19769B5DD243F19E940C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_19769B5DD243F19E940C_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<Placemark id="04CA1BF1DE3EF40529BA">
+		<name>SPPG KESAMBEN 2</name>
+		<LookAt>
+			<longitude>112.3321486</longitude>
+			<latitude>-7.4652265</latitude>
+			<altitude>24.55186739347247</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>500</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_09F28DF5CD43F19E9408</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="1C353CE8053EF40529BA">20</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3321486,-7.4652265,24.79618140309356</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05546594993E1FB84BB0">
+		<name>Posyandu Kusuma Wijaya Patuk : 49</name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 28 Orang<br></li><li>Bumil&nbsp; : 4 Orang<br></li><li>Busui&nbsp; : 17 Orang<br></li></ol><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.3300198186434</longitude>
+			<latitude>-7.457176338945366</latitude>
+			<altitude>26.23645084949363</altitude>
+			<heading>354.453552007189</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99970422574037</gx:fovy>
+			<range>302.5780433731416</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_19769B5DD243F19E940C</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="09EB3EC31B3E1FB84BB1">25</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3300521,-7.457060900000001,26.24430831738655</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DF9FDA1363E1F9A401D">
+		<name>Posyandu Melati Ngembul</name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 44 Orang<br></li><li>Bumil&nbsp; : 15 Orang<br></li><li>Busui&nbsp; : 22 Orang<br></li></ol><div><br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.3320217523536</longitude>
+			<latitude>-7.463625988170032</latitude>
+			<altitude>25.81678300412276</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>300.8632950397077</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1721B66B6143F19E9404</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="194A1037123E1F9A401D">78</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3320594,-7.463367500000001,25.9513784499779</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05699CF2BD3E1FE69F4D">
+		<name>Posyandu Anggrek Kesamben 1</name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 13 Orang<br></li><li>Bumil&nbsp; : 1 Orang<br></li><li>Busui&nbsp; : 9 Orang<br></li></ol><div><br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.3390855287869</longitude>
+			<latitude>-7.460619087016433</latitude>
+			<altitude>25.75617135514038</altitude>
+			<heading>15.75096504038645</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>221.5314251478776</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1721B66B6143F19E9404</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="08CCF939113E1FE69F50">73</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3392084,-7.460627799999999,25.65938378116178</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0100F4578B3E1FA28908">
+		<name>Posyandu Mawar Kedung Sambi</name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 47 Orang<br></li><li>Bumil&nbsp; : 4 Orang<br></li><li>Busui&nbsp; : 21 Orang<br></li></ol><div><br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.3269822644686</longitude>
+			<latitude>-7.461198165431662</latitude>
+			<altitude>26.77152687546352</altitude>
+			<heading>81.63159611491341</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>268.344845006759</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1721B66B6143F19E9404</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="0407D6B3E33E1FA2890B">25</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.327114,-7.461182900000001,26.46321116758456</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="002B8539183E1FCFAA63">
+		<name>Posyandu Keluarga Bougenville </name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 30 Orang<br></li><li>Bumil&nbsp; : 5 Orang<br></li><li>Busui&nbsp; : 7 Orang<br></li></ol><div><br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.3355302</longitude>
+			<latitude>-7.4583004</latitude>
+			<altitude>26.05412888295703</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>500</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1721B66B6143F19E9404</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="07DB20B7873E1FCFAA64">19</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3355302,-7.4583004,26.05412888295703</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08D33DDB723EC4ADE7CD">
+		<name>Posyandu Anggrek Jombatan 1</name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 59 Orang<br></li><li>Bumil&nbsp; : 6 Orang<br></li><li>Busui&nbsp; : 27 Orang<br></li></ol><div><br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.3179212</longitude>
+			<latitude>-7.4472599</latitude>
+			<altitude>29.33421231697825</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>500</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_19769B5DD243F19E940C</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="17DA8193753EC4ADE7CD">23</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3179212,-7.4472599,29.49522864877056</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E466CE7763EC4BF1883">
+		<name>Posyandu Lavender Jombatan 3</name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 41 Orang<br></li><li>Bumil&nbsp; : 5 Orang<br></li><li>Busui&nbsp; : 25 Orang<br></li></ol><div><br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.316169</longitude>
+			<latitude>-7.4504526</latitude>
+			<altitude>27.67010794210585</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>500</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1721B66B6143F19E9404</styleUrl>
+		<Point>
+			<coordinates>112.316169,-7.4504526,27.67010794210585</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0446CD425D428F7A0F62">
+		<gx:mid>/g/1hm5dx71r</gx:mid>
+		<gx:fid>0x2e7816a0adc577f9:0x23383ad413d9385e</gx:fid>
+		<LookAt>
+			<longitude>112.3153124</longitude>
+			<latitude>-7.450406899999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2663.929003824449</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07DDE2BB8E43F19E9404</styleUrl>
+		<Point>
+			<altitudeMode>relativeToGround</altitudeMode>
+			<coordinates>112.3153072,-7.4504247,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EF097AAE53EC4D48E74">
+		<name>Posyandu Tulipe Jombatan 2</name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 39 Orang<br></li><li>Bumil&nbsp; : 0 Orang<br></li><li>Busui&nbsp; : 16 Orang<br></li></ol><div><br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.3163378</longitude>
+			<latitude>-7.4496186</latitude>
+			<altitude>27.20382667799933</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>500</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_19769B5DD243F19E940C</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="177DC39E293EC4D48E74">18</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3163378,-7.449618600000001,27.20382667799933</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0516E0D01B3EC48C170B">
+		<name>Posyandu Flamboyan Candisari</name>
+		<description><![CDATA[<div><b>Data PM Bulan 19 Juni 2026 (Belum Update)</b><br></div><ol><li>Balita&nbsp; : 35 Orang<br></li><li>Bumil&nbsp; : 8 Orang<br></li><li>Busui&nbsp; : 12 Orang<br></li></ol><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.3018469</longitude>
+			<latitude>-7.4681433</latitude>
+			<altitude>26.47658638809127</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>766.4999866485596</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_19769B5DD243F19E940C</styleUrl>
+		<Point>
+			<coordinates>112.3018469,-7.468143300000001,26.47658638809127</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D6043D7EA3EC51C4F62">
+		<name>Posyandu Teratai Pulokunci</name>
+		<description><![CDATA[<div>Data PM Per&nbsp;</div>]]></description>
+		<LookAt>
+			<longitude>112.3095751132307</longitude>
+			<latitude>-7.445647390555233</latitude>
+			<altitude>28.51116103156441</altitude>
+			<heading>2.287219245129582e-10</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>322.6237927970215</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1721B66B6143F19E9404</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="12F7F67A633EC51C4F62">40</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.309613,-7.4454504,28.62112021994969</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="008F68A1B23F73B83EC6">
+		<name>SPS AL MUTAQQIN</name>
+		<LookAt>
+			<longitude>112.3319559774375</longitude>
+			<latitude>-7.464102211081803</latitude>
+			<altitude>25.89688265846429</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>225.0167334740036</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C0EDC3CBA43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3322275244828,-7.463962013455578,26.0581319092861</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05605786B33F73C25590">
+		<name>TK PGRI 3 CANDISARI KESAMBEN</name>
+		<LookAt>
+			<longitude>112.3000460513396</longitude>
+			<latitude>-7.465579872086623</latitude>
+			<altitude>26.6969129941941</altitude>
+			<heading>0.0001041988675294054</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>276.8677813761315</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C0EDC3CBA43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3005473456417,-7.465682110408094,26.51887435666417</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A47244A563F73C1FB88">
+		<name>SD NEGERI JOMBATAN 02</name>
+		<LookAt>
+			<longitude>112.2996922755591</longitude>
+			<latitude>-7.465458803713721</latitude>
+			<altitude>27.3331543198076</altitude>
+			<heading>0.000104516680837858</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>276.2315330961064</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C0EDC3CBA43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3001245411218,-7.465515709475627,26.8763198159958</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="028A07A9863F73BFB6B9">
+		<name>TAPAS AL IKHLAS GARU PODOROTO</name>
+		<LookAt>
+			<longitude>112.3248305729399</longitude>
+			<latitude>-7.459896677835932</latitude>
+			<altitude>27.31239966090688</altitude>
+			<heading>0.0001119946532494067</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>837.2258795934615</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C0EDC3CBA43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3248773838243,-7.459712369963608,27.62831801889204</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DB3DD7E303F73BB91D0">
+		<name>Posyandu Seroja Tambakrejo</name>
+		<LookAt>
+			<longitude>112.2976212138268</longitude>
+			<latitude>-7.471264478985965</latitude>
+			<altitude>27.49866714265657</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>80.64133472285903</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C0EDC3CBA43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.2977343973615,-7.471227424345149,27.49203012305924</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0023E2CC643F09628DBD">
+		<name>SPPG JOMBANG JOMBATAN</name>
+		<LookAt>
+			<longitude>112.3016631</longitude>
+			<latitude>-7.4599945</latitude>
+			<altitude>26.64114261296139</altitude>
+			<heading>262.8704223632812</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>861.0000133514404</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2FDFE77C5843F19E9404</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="1B1069AE1B3F09628DBD">98</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3016631,-7.4599945,26.23584976821844</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F59A74F073F1EA084BD">
+		<name>SPPG JOMBANG JOMBOK 1</name>
+		<LookAt>
+			<longitude>112.3729289</longitude>
+			<latitude>-7.480667700000001</latitude>
+			<altitude>22.91154332466605</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2130.961667551366</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0B4508229543F19E940B</styleUrl>
+		<Point>
+			<coordinates>112.3729289,-7.480667700000001,22.91154332466605</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D071C61933F1EA29059">
+		<gx:mid>/g/11yn6bvt46</gx:mid>
+		<gx:fid>0x2e78130038a0049b:0xa127e3913fb84acf</gx:fid>
+		<LookAt>
+			<longitude>112.3411784</longitude>
+			<latitude>-7.461731800000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2663.844187179136</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F2BCAD32643F19E9403</styleUrl>
+		<Point>
+			<altitudeMode>relativeToGround</altitudeMode>
+			<coordinates>112.3411784,-7.461731800000001,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09D9F8AD883EF40B5A79">
+		<name>SPPG CARANGREJO </name>
+		<LookAt>
+			<longitude>112.3461722</longitude>
+			<latitude>-7.497791699999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2663.573272583043</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03A862377D43F19E9409</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3461722,-7.497791699999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EDF830C0D3F1E9D7606">
+		<name>Posyandu Dusun Kandangan</name>
+		<LookAt>
+			<longitude>112.342721292361</longitude>
+			<latitude>-7.492208915357477</latitude>
+			<altitude>23.919086311988</altitude>
+			<heading>1.78419618275738e-11</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>984.681117747532</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_101A31D3FB43F19E9408</styleUrl>
+		<Point>
+			<coordinates>112.342721292361,-7.492208915357477,23.919086311988</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C302A83E93F2226CED9">
+		<name>Posyandu Dusun Carangrejo</name>
+		<LookAt>
+			<longitude>112.3418286600742</longitude>
+			<latitude>-7.498728314667505</latitude>
+			<altitude>27.13583466685754</altitude>
+			<heading>52.63338733270253</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35.00000000000002</gx:fovy>
+			<range>252.856020215404</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_101A31D3FB43F19E9408</styleUrl>
+		<Point>
+			<coordinates>112.3418286600742,-7.498728314667505,27.13583466685754</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B292A52B33F2228B095">
+		<name>Posyandu Dusun Carangpranti</name>
+		<LookAt>
+			<longitude>112.3427224914613</longitude>
+			<latitude>-7.492517929357474</latitude>
+			<altitude>23.78136878380094</altitude>
+			<heading>65.1563081503468</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>82.26891210510075</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3427224914613,-7.492517929357474,23.78136878380094</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0704E6EA4D3F222B02A3">
+		<name>Posyandu Cangring Malang</name>
+		<LookAt>
+			<longitude>112.3408640118822</longitude>
+			<latitude>-7.486870532395564</latitude>
+			<altitude>24.91764585334149</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>171.8893878855306</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3408640118822,-7.486870532395564,24.91764585334149</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CD0C8BB663F222C51BE">
+		<name>Posyandu Kedungmulyo</name>
+		<LookAt>
+			<longitude>112.354082297492</longitude>
+			<latitude>-7.485140626148766</latitude>
+			<altitude>24.35423532674081</altitude>
+			<heading>5.441656409360963e-12</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>82.0944716979193</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.354082297492,-7.485140626148766,24.35423532674081</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E807402C33F222D18C2">
+		<name>Posyandu Dusun Kedungpapar</name>
+		<LookAt>
+			<longitude>112.3211126930275</longitude>
+			<latitude>-7.493028245314708</latitude>
+			<altitude>27.31761504232805</altitude>
+			<heading>5.910828456970944e-13</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>155.6164996742336</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3211126930275,-7.493028245314708,27.31761504232805</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="045BEFD85B3F222DF4E0">
+		<name>Posyandu Krandekan</name>
+		<LookAt>
+			<longitude>112.3091878621497</longitude>
+			<latitude>-7.48733978024588</latitude>
+			<altitude>28.14192413124307</altitude>
+			<heading>359.9999999998435</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>46.64079889324967</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3091878621497,-7.48733978024588,28.14192413124307</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EA452D1823F222ED421">
+		<name>Posyandu Dusun Kedungmlati</name>
+		<LookAt>
+			<longitude>112.3114271502376</longitude>
+			<latitude>-7.485294276261763</latitude>
+			<altitude>27.5992741470658</altitude>
+			<heading>359.9999999999815</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>86.79699800962227</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3114271502376,-7.485294276261763,27.5992741470658</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B64AF770C3F222FA2C9">
+		<name>Posyandu Dusun Ingas Keras</name>
+		<LookAt>
+			<longitude>112.3105580168399</longitude>
+			<latitude>-7.4782371378806</latitude>
+			<altitude>27.47234309647551</altitude>
+			<heading>77.42833924028902</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>109.5838172497861</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3105580168399,-7.4782371378806,27.47234309647551</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09A48B97403F223048FF">
+		<name>Posyandu Dusun Kedungbendo</name>
+		<LookAt>
+			<longitude>112.3170675469201</longitude>
+			<latitude>-7.493200224164326</latitude>
+			<altitude>28.4933797273509</altitude>
+			<heading>0.0001803930644282798</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>73.06308833139155</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3170675469201,-7.493200224164326,28.4933797273509</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="088C9422293F2233D632">
+		<name>KB TUNAS HARAPAN</name>
+		<LookAt>
+			<longitude>112.3122801059997</longitude>
+			<latitude>-7.492661120975316</latitude>
+			<altitude>26.18215419096182</altitude>
+			<heading>359.9997163297226</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>137.0636310139162</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3122801059997,-7.492661120975316,26.18215419096182</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="000585F6933F22349C66">
+		<name>KB BHINA BAKTI</name>
+		<LookAt>
+			<longitude>112.3081796480148</longitude>
+			<latitude>-7.486494460262884</latitude>
+			<altitude>26.68933288933942</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>62.57659789385799</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3081796480148,-7.486494460262884,26.68933288933942</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08A40126073F2235C5F8">
+		<name>TK PGRI 2 KEDUNGMLATI</name>
+		<LookAt>
+			<longitude>112.3081752596938</longitude>
+			<latitude>-7.486513110143616</latitude>
+			<altitude>26.56680448344568</altitude>
+			<heading>339.8221739901645</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>46.75058538701706</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3081752596938,-7.486513110143616,26.56680448344568</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0269A809B53F2236B4BC">
+		<name>TK ISLAM Miftachul Ilmi</name>
+		<LookAt>
+			<longitude>112.3166446515866</longitude>
+			<latitude>-7.493268577462505</latitude>
+			<altitude>26.7597655113134</altitude>
+			<heading>359.9915708673572</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>110.1006545379096</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3166446515866,-7.493268577462505,26.7597655113134</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="046918C7FF3F22378DA4">
+		<name>RA AL Muslimun </name>
+		<LookAt>
+			<longitude>112.3123048294755</longitude>
+			<latitude>-7.492673304306125</latitude>
+			<altitude>26.20407452297214</altitude>
+			<heading>359.9999901830179</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>219.6766609367114</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3123048294755,-7.492673304306125,26.20407452297214</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CB074DC7A3F22383161">
+		<name>MI Muhammadiyah 7</name>
+		<LookAt>
+			<longitude>112.3211422212306</longitude>
+			<latitude>-7.493498621581374</latitude>
+			<altitude>25.92645954575803</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>96.36969420919741</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3211422212306,-7.493498621581374,25.92645954575803</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B2FA4E1F23F2238E256">
+		<name>MI Miftachul Ilmi</name>
+		<LookAt>
+			<longitude>112.3166447570688</longitude>
+			<latitude>-7.493282876459896</latitude>
+			<altitude>26.76164490283297</altitude>
+			<heading>7.158112094461924e-12</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>102.4483267444884</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3166447570688,-7.493282876459896,26.76164490283297</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F94D92E163F223993B1">
+		<name>SD Negeri Kedung Melati</name>
+		<LookAt>
+			<longitude>112.3080889903493</longitude>
+			<latitude>-7.486332764879945</latitude>
+			<altitude>27.80334976749448</altitude>
+			<heading>2.364009769180492e-13</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>209.1110827357625</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3080889903493,-7.486332764879945,27.80334976749448</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="031E76C9443F223A6E53">
+		<name>TAPAS RA AL Muslimun </name>
+		<LookAt>
+			<longitude>112.339219770837</longitude>
+			<latitude>-7.500470837434303</latitude>
+			<altitude>26.02577354172602</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>127.4331298815378</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.339219770837,-7.500470837434303,26.02577354172602</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0212A258673F223B1F6F">
+		<name>TAPAS AL Amanah Carangrejo </name>
+		<LookAt>
+			<longitude>112.3394129879105</longitude>
+			<latitude>-7.498303524129343</latitude>
+			<altitude>26.49664977480816</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>59.09612789159837</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3394129879105,-7.498303524129343,26.49664977480816</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B1CB2B4E43F223C12A1">
+		<name>TAPAS AL Amanah Kandangan</name>
+		<LookAt>
+			<longitude>112.3471894636107</longitude>
+			<latitude>-7.485938409357995</latitude>
+			<altitude>23.53256931313676</altitude>
+			<heading>7.472607408421392e-14</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>280.0528934353497</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.3471894636107,-7.485938409357995,23.53256931313676</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="092E0979C93F223CE9C2">
+		<name>SD Negeri Carangrejo 2</name>
+		<LookAt>
+			<longitude>112.3456114674952</longitude>
+			<latitude>-7.490241610888478</latitude>
+			<altitude>23.73608083402867</altitude>
+			<heading>1.563689557322333e-13</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>257.6401316768533</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<coordinates>112.3456114674952,-7.490241610888478,23.73608083402867</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0364C156893F223DD266">
+		<name>Posyandu Dusun Carangpuspo</name>
+		<LookAt>
+			<longitude>112.338257162449</longitude>
+			<latitude>-7.499055525741174</latitude>
+			<altitude>25.62842460413708</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>138.1108644857887</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1BA05ABF9F43F19E9406</styleUrl>
+		<Point>
+			<coordinates>112.338257162449,-7.499055525741174,25.62842460413708</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AE353D0323F7490967A">
+		<name>SPPG JOMBANG PODOROTO KESAMBEN</name>
+		<LookAt>
+			<longitude>112.3224673373028</longitude>
+			<latitude>-7.454660535592197</latitude>
+			<altitude>28.48727397895959</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>315.2388765562137</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_3AB91E42F943F19E9408</styleUrl>
+		<Point>
+			<coordinates>112.3224673373028,-7.454660535592197,28.48727397895959</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A1DEDBA233F224094AB">
+		<name>SMK AL IHSANI</name>
+		<LookAt>
+			<longitude>112.3198619278723</longitude>
+			<latitude>-7.456133446650145</latitude>
+			<altitude>27.5837506782821</altitude>
+			<heading>4.365616562273303e-12</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2131.532560641062</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_15B4FA3E0243F19E940B</styleUrl>
+		<Point>
+			<coordinates>112.3198619278723,-7.456133446650145,27.5837506782821</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05B2C7A48A3F22438913">
+		<name>SMP HARAPAN PODOROTO</name>
+		<LookAt>
+			<longitude>112.318747180185</longitude>
+			<latitude>-7.45613557056683</latitude>
+			<altitude>27.16182319239005</altitude>
+			<heading>14.80416928782872</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>724.9977647991183</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_3AB91E42F943F19E9408</styleUrl>
+		<Point>
+			<coordinates>112.318747180185,-7.45613557056683,27.16182319239005</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03B73242E23F2243DAD2">
+		<name>KB AL IHSANI</name>
+		<LookAt>
+			<longitude>112.318774200648</longitude>
+			<latitude>-7.456328414963496</latitude>
+			<altitude>26.95101700166546</altitude>
+			<heading>14.80416577986517</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>725.2084955324972</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_3AB91E42F943F19E9408</styleUrl>
+		<Point>
+			<coordinates>112.318774200648,-7.456328414963496,26.95101700166546</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04AFF2E1A23F2244626A">
+		<name>RA AL IHSANI PODOROTO </name>
+		<LookAt>
+			<longitude>112.3195195436243</longitude>
+			<latitude>-7.456715519003192</latitude>
+			<altitude>27.09753456665612</altitude>
+			<heading>14.80405719532323</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>658.5074438325682</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_3AB91E42F943F19E9408</styleUrl>
+		<Point>
+			<coordinates>112.3195195436243,-7.456715519003192,27.09753456665612</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DD8A90C5F3F2245BC55">
+		<name>MIS AL IHSANI</name>
+		<LookAt>
+			<longitude>112.3190848423727</longitude>
+			<latitude>-7.456134920292054</latitude>
+			<altitude>27.13583192809824</altitude>
+			<heading>0.1119645514075812</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>289.7836376849591</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_3AB91E42F943F19E9408</styleUrl>
+		<Point>
+			<coordinates>112.3190848423727,-7.456134920292054,27.13583192809824</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07E67A907F3F1EA10CB7">
+		<name>SPPG JOMBANG JOMBOK 2</name>
+		<LookAt>
+			<longitude>112.3729466197013</longitude>
+			<latitude>-7.480817172776672</latitude>
+			<altitude>22.48751915443114</altitude>
+			<heading>1.172565412918833e-14</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99959744686507</gx:fovy>
+			<range>345.5262508747911</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3729466197013,-7.480817172776672,22.48751915443114</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="036290A4F83F22465F60">
+		<name>SD Negeri Podoroto Kesamben</name>
+		<LookAt>
+			<longitude>112.3228453798255</longitude>
+			<latitude>-7.460950783305203</latitude>
+			<altitude>27.13587580483296</altitude>
+			<heading>0.0002189891956103959</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>301.5077481899061</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3228453798255,-7.460950783305203,27.13587580483296</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D2940E5E83F22486A72">
+		<name>SDN POJOKREJO </name>
+		<LookAt>
+			<longitude>112.3447365783845</longitude>
+			<latitude>-7.464577098272142</latitude>
+			<altitude>25.15561895190941</altitude>
+			<heading>7.74372708266899e-09</heading>
+			<tilt>1.432455684719393</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>943.9844054252899</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3447365783845,-7.464577098272142,25.15561895190941</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EFB80797C3F2248A679">
+		<name>SMA PGRI POJOKREJO </name>
+		<LookAt>
+			<longitude>112.3448384009442</longitude>
+			<latitude>-7.463842388096209</latitude>
+			<altitude>25.1066409950592</altitude>
+			<heading>1.979698878374265e-10</heading>
+			<tilt>1.43245569509958</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>944.0333565151377</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3448384009442,-7.463842388096209,25.1066409950592</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="071EE044C33F224BCF5F">
+		<name>MI AL HIDAYAH POJOKREJO </name>
+		<LookAt>
+			<longitude>112.3451866295052</longitude>
+			<latitude>-7.462031402164027</latitude>
+			<altitude>26.72433962299548</altitude>
+			<heading>4.874277030048545e-12</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>873.0312840572153</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3451866295052,-7.462031402164027,26.72433962299548</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09A3F000EB3F224CDF30">
+		<name>MA AL FALAH</name>
+		<LookAt>
+			<longitude>112.3433513357032</longitude>
+			<latitude>-7.462016291888498</latitude>
+			<altitude>26.1641918556074</altitude>
+			<heading>359.9999999999816</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>187.7015865431531</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3433513357032,-7.462016291888498,26.1641918556074</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="054DF4DDEA3F224E2FCC">
+		<name>MTS AL FALAH</name>
+		<LookAt>
+			<longitude>112.3433606984036</longitude>
+			<latitude>-7.462036657338034</latitude>
+			<altitude>26.3719965967276</altitude>
+			<heading>2.191250054242997e-10</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>104.7163359634396</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3433606984036,-7.462036657338034,26.3719965967276</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E5C4EE7143F224ED867">
+		<name>RA PERWANIDA POJOKREJO</name>
+		<LookAt>
+			<longitude>112.3451665686406</longitude>
+			<latitude>-7.462037020634473</latitude>
+			<altitude>26.67753312880247</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>159.8655794320621</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3451665686406,-7.462037020634473,26.67753312880247</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0398B1A50A3F224F73C3">
+		<name>SLB PELITA BANGSA</name>
+		<LookAt>
+			<longitude>112.3531860397526</longitude>
+			<latitude>-7.46190728060602</latitude>
+			<altitude>24.97234567393502</altitude>
+			<heading>359.9999999999994</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>135.3274086346755</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3531860397526,-7.46190728060602,24.97234567393502</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="068BD019563F225075C3">
+		<name>KB Amanatul Umah</name>
+		<LookAt>
+			<longitude>112.3495752307691</longitude>
+			<latitude>-7.456763238720336</latitude>
+			<altitude>26.48278881072483</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>73.58988039844007</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3495752307691,-7.456763238720336,26.48278881072483</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CD3F8123A3F2252F9DC">
+		<name>SDN Wuluh 2</name>
+		<LookAt>
+			<longitude>112.3555553296437</longitude>
+			<latitude>-7.46088557529575</latitude>
+			<altitude>25.01412328687847</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>159.3348703507218</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3555553296437,-7.46088557529575,25.01412328687847</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AA96C28833F2253D764">
+		<name>TK TUNAS KARYA Wuluh</name>
+		<description><![CDATA[<div><b>Data PM Per 19 Juni 2026 (Belum Update)</b><br></div><div><br></div><ol><li>Balita&nbsp; :&nbsp;<br></li><li>Bumil&nbsp; :&nbsp;<br></li><li>Busui&nbsp; :&nbsp;</li></ol><div><br></div>]]></description>
+		<LookAt>
+			<longitude>112.360310641728</longitude>
+			<latitude>-7.459232010331924</latitude>
+			<altitude>24.81630288800552</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>104.5768184040935</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0A0ECA956143F19E940C</styleUrl>
+		<Point>
+			<coordinates>112.360310641728,-7.459232010331924,24.81630288800552</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EBDAA5A343F22550CB8">
+		<name>MI Islamiyah Belimbing </name>
+		<LookAt>
+			<longitude>112.3799368454303</longitude>
+			<latitude>-7.460989208269392</latitude>
+			<altitude>24.81779570987444</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>92.34244146044148</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3799368454303,-7.460989208269392,24.81779570987444</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C994FE0833F22555693">
+		<name>RA Islamiyah Belimbing </name>
+		<LookAt>
+			<longitude>112.3800271722708</longitude>
+			<latitude>-7.460907850231345</latitude>
+			<altitude>24.83441508696732</altitude>
+			<heading>2.013176862434322e-12</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>92.32582312170052</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3800271722708,-7.460907850231345,24.83441508696732</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09BC7220DE3F225656DF">
+		<name>SDN 2 BELIMBING KESAMBEN</name>
+		<LookAt>
+			<longitude>112.3876691282664</longitude>
+			<latitude>-7.461763109694807</latitude>
+			<altitude>23.83096245222008</altitude>
+			<heading>5.38919698933269e-14</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>320.5535696222069</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3876691282664,-7.461763109694807,23.83096245222008</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F1B8A791B3F2256B08E">
+		<name>KB Kasih Ibu Belimbing</name>
+		<LookAt>
+			<longitude>112.3878555140913</longitude>
+			<latitude>-7.4616033588085</latitude>
+			<altitude>24.71544038677835</altitude>
+			<heading>359.9999999995878</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>319.6690892530387</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_026F49439C43F19E93FF</styleUrl>
+		<Point>
+			<coordinates>112.3878555140913,-7.4616033588085,24.71544038677835</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BEE496F3841E1F23769">
+		<name>KB Bundaku Jatiduwur</name>
+		<LookAt>
+			<longitude>112.2892229</longitude>
+			<latitude>-7.4379369</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.595423896971</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2892229,-7.4379369,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00A026B49641E1F2C5B4">
+		<name>RA Perwanida Jatiduwur</name>
+		<LookAt>
+			<longitude>112.2893216</longitude>
+			<latitude>-7.437837499999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.595689141736</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2893216,-7.4378375,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C09A86E7041E1F35B90">
+		<name>MI Nurul Hidayah Jatiduwur</name>
+		<LookAt>
+			<longitude>112.2894227</longitude>
+			<latitude>-7.4377829</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.59583483807</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2894227,-7.437782899999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A47802B0941E1F4AA64">
+		<name>TK Tunas Bangsa Jatiduwur</name>
+		<LookAt>
+			<longitude>112.2996447</longitude>
+			<latitude>-7.443012199999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.581876002429</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2996447,-7.4430122,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A66E7FCFE41E1F520C9">
+		<name>SDN JATIDUWUR</name>
+		<LookAt>
+			<longitude>112.2996342</longitude>
+			<latitude>-7.4431384</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.581539010252</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2996342,-7.4431384,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F105C9C5F41E1F6EAEC">
+		<name>SDN GUMULAN</name>
+		<LookAt>
+			<longitude>112.2817011</longitude>
+			<latitude>-7.4433886</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.580870883826</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2817011,-7.4433886,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E5F73261241E2004DF6">
+		<name>MI miftahul Ulum Sapon</name>
+		<LookAt>
+			<longitude>112.3008759</longitude>
+			<latitude>-7.459280199999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.538388852709</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3008759,-7.459280199999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BB3433EFD41E1F64250">
+		<name>TK Dharma Wanita Gumulan</name>
+		<LookAt>
+			<longitude>112.2817119</longitude>
+			<latitude>-7.443499099999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.580575800923</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2817119,-7.443499099999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00CE0BB5B741E201BA96">
+		<name>RA MIFTAHUL ULUM SAPON</name>
+		<LookAt>
+			<longitude>112.3007363</longitude>
+			<latitude>-7.4592825</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.538382697764</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3007363,-7.4592825,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F020962F241E1ECAD94">
+		<name>MI BABUL ULUM GUMULAN</name>
+		<LookAt>
+			<longitude>112.2810151</longitude>
+			<latitude>-7.447290100000002</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.570449558852</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2810151,-7.447290100000001,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E7C30DCF941E1EECC1C">
+		<name>RA Perwanida Gumulan</name>
+		<LookAt>
+			<longitude>112.2794999</longitude>
+			<latitude>-7.441706699999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.585361750177</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2794999,-7.441706699999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F5A20B0EE41E1EF7117">
+		<name>KB Aisyiyah Bustanul Athfal Gumulan</name>
+		<LookAt>
+			<longitude>112.2796142</longitude>
+			<latitude>-7.4419157</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.58480375086</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2796142,-7.4419157,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="050A1FB66F41E1F02E87">
+		<name>MI Muhammadiyah 12 Gumulan</name>
+		<LookAt>
+			<longitude>112.2794708</longitude>
+			<latitude>-7.442026899999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.584506856858</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_2E11A829D943F19E9408</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2794708,-7.442026899999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0312A9A9623EF409F9CD">
+		<name>SPPG KEDUNGBETIK </name>
+		<LookAt>
+			<longitude>112.2903556</longitude>
+			<latitude>-7.46645</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2663.808813159266</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2903556,-7.46645,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0462E3794541E1FC2493">
+		<name>KB Aisyiah</name>
+		<LookAt>
+			<longitude>112.2957393</longitude>
+			<latitude>-7.464067</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.525575005517</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2957393,-7.464067,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05D98934CD41E1E916A9">
+		<name>KB roudhotul mustofa</name>
+		<LookAt>
+			<longitude>112.2864051</longitude>
+			<latitude>-7.484348100000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.471193918266</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2864051,-7.4843481,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09DB03095E41E1E9C170">
+		<name>SMP Negeri 2 Kesamben</name>
+		<LookAt>
+			<longitude>112.2986244</longitude>
+			<latitude>-7.4698973</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.50995679921</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2986244,-7.4698973,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B8852A51341E1EA9B88">
+		<name>SMA miftahul ulum</name>
+		<LookAt>
+			<longitude>112.2881814</longitude>
+			<latitude>-7.4844724</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.470860173537</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2881814,-7.4844724,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09094B305841E1EB3253">
+		<name>MI Miftahul Ulum</name>
+		<LookAt>
+			<longitude>112.2882801</longitude>
+			<latitude>-7.4841121</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.471827561693</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2882801,-7.4841121,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0410BADBD241E1EBE8F9">
+		<name>RA Babul Ulum Gumulan</name>
+		<LookAt>
+			<longitude>112.2809925</longitude>
+			<latitude>-7.447501099999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.569885801004</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2809925,-7.447501099999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="001202CB5641E1ED73DC">
+		<name>RA Miftahul Ulum</name>
+		<LookAt>
+			<longitude>112.2881546</longitude>
+			<latitude>-7.483886399999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.472433531826</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2881546,-7.483886399999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03B19385B341E1EE2DD9">
+		<name>MTS Miftahul Ulum</name>
+		<LookAt>
+			<longitude>112.2876463</longitude>
+			<latitude>-7.483921599999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.472339026377</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2876463,-7.483921599999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04D83A931441E1F0FD74">
+		<name>RA Subanol Waton</name>
+		<LookAt>
+			<longitude>112.2961989</longitude>
+			<latitude>-7.489975299999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.456079418675</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2961989,-7.4899753,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05CCE3F2FB41E1F1908E">
+		<name>KB Tunas Bangsa</name>
+		<LookAt>
+			<longitude>112.2962001</longitude>
+			<latitude>-7.489975399999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.456079149977</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2962001,-7.4899754,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="024FE5D6CF41E1F3F2DC">
+		<name>KB Al-Jihad</name>
+		<LookAt>
+			<longitude>112.2915245</longitude>
+			<latitude>-7.469472499999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.511095161415</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2915245,-7.469472499999998,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07B701544B41E1F7669F">
+		<name>SDN KEDUNGBETIK</name>
+		<LookAt>
+			<longitude>112.2905525</longitude>
+			<latitude>-7.465381499999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.522054778098</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2905525,-7.465381499999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0253FC19F941E1F5B079">
+		<name>TK Al-Jihad</name>
+		<LookAt>
+			<longitude>112.2913411</longitude>
+			<latitude>-7.469313100000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.51152229867</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2913411,-7.469313099999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00DF8D989041E1F7DDB9">
+		<name>MTS Al-Hidayah</name>
+		<LookAt>
+			<longitude>112.2918753</longitude>
+			<latitude>-7.464156600000003</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.525335076465</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2918753,-7.4641566,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AAF777B2C41E1F85AE4">
+		<name>MA Al-Hidayah</name>
+		<LookAt>
+			<longitude>112.2917798</longitude>
+			<latitude>-7.4644923</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.524436120481</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2917798,-7.464492300000001,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="091385CF4D41E1F8D1EF">
+		<name>MI MUHAMMADIYYAH 11 POJOK KULON</name>
+		<LookAt>
+			<longitude>112.2806179</longitude>
+			<latitude>-7.454155600000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.552097934708</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2806179,-7.4541556,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06EB02FF5F41E1F95097">
+		<name>TK AL HIDAYAH</name>
+		<LookAt>
+			<longitude>112.2918213</longitude>
+			<latitude>-7.464436399999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.524585815366</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2918213,-7.464436399999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="065D68CABA41E1F9CD33">
+		<name>MI AL-HIDAYAH</name>
+		<LookAt>
+			<longitude>112.2919322</longitude>
+			<latitude>-7.464430699999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.524601079361</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2919322,-7.464430699999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="084FF2F40A41E1FA3510">
+		<name>KB AR RAHMAN POJOK KULON</name>
+		<LookAt>
+			<longitude>112.2832003</longitude>
+			<latitude>-7.4553508</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.548901428115</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2832003,-7.4553508,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="064C7CB66041E1FAB3D1">
+		<name>RA AR RAHMAN POJOK KULON</name>
+		<LookAt>
+			<longitude>112.2833666</longitude>
+			<latitude>-7.4553802</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.54882279279</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2833666,-7.4553802,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0196CF50CD41E1FB4297">
+		<name>MI Muhammadiyah</name>
+		<LookAt>
+			<longitude>112.2958917</longitude>
+			<latitude>-7.464154899999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.525339628717</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2958917,-7.464154899999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="063C95C49241E1FBC2B9">
+		<name>RA MUSLIMAT POJOK KULON</name>
+		<LookAt>
+			<longitude>112.2831511</longitude>
+			<latitude>-7.457571700000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.542960386469</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2831511,-7.457571699999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08E4DDF2F641E1FCC1E6">
+		<name>TK Aisyiah</name>
+		<LookAt>
+			<longitude>112.2958013</longitude>
+			<latitude>-7.463957100000002</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.525869289599</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2958013,-7.4639571,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08FD53BF8541E1FD237C">
+		<name>SMP Muhammadiyah</name>
+		<LookAt>
+			<longitude>112.295803</longitude>
+			<latitude>-7.4640486</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.525624276308</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.295803,-7.464048600000001,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="042A2C212641E1FD9E37">
+		<name>MI ISLAHUL ISLAMIYAH POJOK KULON</name>
+		<LookAt>
+			<longitude>112.2831919</longitude>
+			<latitude>-7.4593881</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.538100103513</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2831919,-7.459388100000001,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F4C39E75641E1FEB198">
+		<name>SDN POJOK KULON</name>
+		<LookAt>
+			<longitude>112.2813208</longitude>
+			<latitude>-7.464946900000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.523218703671</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2813208,-7.464946899999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08D8F35DBC41E1FFB52C">
+		<name>TK Roudlotul Jannah</name>
+		<LookAt>
+			<longitude>112.2813649</longitude>
+			<latitude>-7.464872</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.523419290597</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2813649,-7.464872,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07158C7EDA41E20133DB">
+		<name>KB Roudlotul Jannah</name>
+		<LookAt>
+			<longitude>112.2813435</longitude>
+			<latitude>-7.4649465</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.523219774902</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02E3FB291B43F19E9407</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.2813435,-7.4649465,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="085F985491423AFC390C">
+		<name>RA MUSLIMAT CARANGREJO</name>
+		<LookAt>
+			<longitude>112.354374</longitude>
+			<latitude>-7.481963</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.477596833427</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.354374,-7.481962999999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CCB6CF775423B0051C1">
+		<name>SPPG JOMBANG KESAMBEN WATUDAKON</name>
+		<LookAt>
+			<longitude>112.3278606</longitude>
+			<latitude>-7.4864413</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.465572956911</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3278606,-7.4864413,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="000A560C30423B023BF7">
+		<name>MI Mubtadiul Ulum Carangrejo Kesamben</name>
+		<LookAt>
+			<longitude>112.3382944</longitude>
+			<latitude>-7.497289299999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.436417403208</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3382944,-7.497289299999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E1F76F01E423B0312A0">
+		<name>SDN CARANGREJO 1</name>
+		<LookAt>
+			<longitude>112.3414168</longitude>
+			<latitude>-7.4984907</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.433185896371</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3414168,-7.4984907,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06019307FD423B0A3986">
+		<name>TK ADE IRMA SURYANI</name>
+		<LookAt>
+			<longitude>112.3313603</longitude>
+			<latitude>-7.486687</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.464913065857</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3313603,-7.486687,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="002F85241E423B1BE6CE">
+		<name>MTsN 8 Jombang</name>
+		<LookAt>
+			<longitude>112.338447</longitude>
+			<latitude>-7.498714699999998</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.432583327959</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.338447,-7.4987147,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0ED031FB67423B1CD9D3">
+		<name>SMK SWADAYA MILENIAL</name>
+		<LookAt>
+			<longitude>112.3370814</longitude>
+			<latitude>-7.460078200000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.536253241795</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3370814,-7.4600782,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06FB1FCCCD423B1DC043">
+		<gx:mid>/g/1hm5tw8cy</gx:mid>
+		<gx:fid>0x2e7813ee036021a7:0xce9abff8a0f6884a</gx:fid>
+		<LookAt>
+			<longitude>112.34607</longitude>
+			<latitude>-7.463950000000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.525888301435</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F2BCAD32643F19E9403</styleUrl>
+		<Point>
+			<altitudeMode>relativeToGround</altitudeMode>
+			<coordinates>112.34607,-7.46395,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="021089B054423B1E9329">
+		<name>SMP Swadaya Kesamben</name>
+		<LookAt>
+			<longitude>112.3373246</longitude>
+			<latitude>-7.4605725</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.534930280563</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3373246,-7.460572499999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FD8DCFBA9423B1F5766">
+		<name>SLB PELITA HATI KESAMBEN</name>
+		<LookAt>
+			<longitude>112.3311587</longitude>
+			<latitude>-7.487277100000001</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.463328111668</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3311587,-7.4872771,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A22D6DF35423B217F0B">
+		<name>SD Negeri Watudakon Kesamben</name>
+		<LookAt>
+			<longitude>112.3313096</longitude>
+			<latitude>-7.487119099999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.463752497231</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3313096,-7.487119099999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B6B5C5445423B227E9F">
+		<name>SDI Tebuireng Ir. Soedigno Kesamben</name>
+		<LookAt>
+			<longitude>112.3379318</longitude>
+			<latitude>-7.459169999999999</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.53868375262</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3379318,-7.459169999999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04BF73975C423B23465C">
+		<name>SD Negeri Kesamben 1</name>
+		<LookAt>
+			<longitude>112.3357942</longitude>
+			<latitude>-7.4654253</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1046.521937471245</range>
+			<altitudeMode>relativeToGround</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_02B350E3E643F19E9401</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>112.3357942,-7.465425300000001,0</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

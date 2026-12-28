@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peta Titik PM &amp; SPPG — Kec. Kesamben</title>
+    <meta
+      name="description"
+      content="Aplikasi pemetaan interaktif berbasis ArcGIS Maps SDK for JavaScript dengan autentikasi multi-level RBAC."
+    />
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ArcGIS Maps SDK for JavaScript (4.30) -->
+    <link
+      rel="stylesheet"
+      href="https://js.arcgis.com/4.30/esri/themes/light/main.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="role-user">
+    <!-- ============ LOGIN GATE ============ -->
+    <div id="loginGate" class="login-gate" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <div class="login-card">
+        <div class="login-header">
+          <div class="brand-mark brand-mark--lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+              <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+              <circle cx="12" cy="11" r="2.2" />
+            </svg>
+          </div>
+          <div>
+            <h1 id="loginTitle" class="login-title">Titik PM &amp; SPPG</h1>
+            <p class="login-subtitle">Masuk untuk mengakses pemetaan ArcGIS Kec. Kesamben</p>
+          </div>
+        </div>
+
+        <form id="loginForm" class="login-form" novalidate>
+          <div class="form-field">
+            <label for="loginIdentifier">Username atau Email</label>
+            <input
+              id="loginIdentifier"
+              name="identifier"
+              type="text"
+              placeholder="mis. superadmin atau kepala.sppg"
+              autocomplete="username"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="loginPassword">Password</label>
+            <div class="password-wrap">
+              <input
+                id="loginPassword"
+                name="password"
+                type="password"
+                placeholder="Masukkan password"
+                autocomplete="current-password"
+                required
+              />
+              <button
+                id="togglePasswordBtn"
+                class="password-toggle"
+                type="button"
+                aria-label="Tampilkan atau sembunyikan password"
+                title="Tampilkan / Sembunyikan Password"
+              >
+                <svg id="eyeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="loginError" class="login-error hidden" role="alert"></div>
+
+          <button id="loginSubmitBtn" type="submit" class="btn btn--primary btn--block">
+            Masuk ke Peta
+          </button>
+        </form>
+
+        <div class="login-seeds">
+          <p class="login-seeds-title">Akun Uji Lokal (klik untuk isi cepat)</p>
+          <div class="seed-grid">
+            <button type="button" class="seed-chip seed-chip--superadmin" data-seed-user="superadmin">
+              <strong>superadmin</strong>
+              <span>Akses Penuh</span>
+            </button>
+            <button type="button" class="seed-chip seed-chip--admin1" data-seed-user="kepala.sppg">
+              <strong>kepala.sppg</strong>
+              <span>Kepala SPPG (admin1)</span>
+            </button>
+            <button type="button" class="seed-chip seed-chip--admin2" data-seed-user="lapangan">
+              <strong>lapangan</strong>
+              <span>Lapangan (admin2)</span>
+            </button>
+            <button type="button" class="seed-chip seed-chip--user" data-seed-user="viewer">
+              <strong>viewer</strong>
+              <span>Read-Only (user)</span>
+            </button>
+          </div>
+          <p class="login-seeds-note">
+            Password akun uji didokumentasikan di <code>README.md</code>. Hanya untuk pengujian lokal.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ MAIN APP ============ -->
+    <div id="appShell" class="app-shell is-locked">
+      <!-- Sidebar Dashboard -->
+      <aside id="sidebar" class="sidebar" aria-label="Panel Dashboard &amp; Filter">
+        <div class="sidebar-header">
+          <div class="brand-row">
+            <div class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+                <circle cx="12" cy="11" r="2.2" />
+              </svg>
+            </div>
+            <div>
+              <h1 class="app-title">Titik PM &amp; SPPG</h1>
+              <p class="app-subtitle" id="roleSubtitle">Kec. Kesamben, Kab. Jombang</p>
+            </div>
+          </div>
+          <button
+            id="sidebarCloseBtn"
+            class="icon-btn mobile-only"
+            type="button"
+            aria-label="Tutup panel"
+          >
+            &times;
+          </button>
+        </div>
+
+        <!-- Bar Sesi Aktif -->
+        <div class="session-bar">
+          <div class="session-info">
+            <span id="sessionRoleBadge" class="role-badge role-badge--user">READ-ONLY</span>
+            <div class="session-text">
+              <strong id="sessionUserName">-</strong>
+              <span id="sessionExpiry">-</span>
+            </div>
+          </div>
+          <button id="logoutBtn" type="button" class="logout-btn" title="Keluar dari sesi">
+            Logout
+          </button>
+        </div>
+
+        <div class="sidebar-status-row">
+          <span id="envBadge" class="status-pill status-pill--neutral">
+            Memuat konfigurasi peta...
+          </span>
+          <span id="visibleCountBadge" class="count-pill">0 / 0 titik</span>
+        </div>
+
+        <div class="sidebar-scroll">
+          <!-- Panel Khusus Role: SUPERADMIN -->
+          <section id="rolePanelSuperadmin" class="role-panel role-panel--superadmin hidden">
+            <div class="section-header">
+              <span class="role-panel-title">Admin Tools</span>
+              <span class="role-tag">Full Access</span>
+            </div>
+            <div class="role-actions-grid">
+              <button type="button" id="saAddPointBtn" class="btn btn--role btn--sm">+ Tambah Titik</button>
+              <button type="button" id="saReviewBtn" class="btn btn--outline btn--sm">Kelola Review</button>
+              <button type="button" id="saExportBtn" class="btn btn--outline btn--sm">Export GeoJSON</button>
+              <button type="button" id="saUsersBtn" class="btn btn--outline btn--sm">Kelola Akun</button>
+              <button type="button" id="saAuditBtn" class="btn btn--outline btn--sm btn--span2">Lihat Audit Log</button>
+            </div>
+          </section>
+
+          <!-- Panel Khusus Role: ADMIN1 (Kepala SPPG) -->
+          <section id="rolePanelAdmin1" class="role-panel role-panel--admin1 hidden">
+            <div class="section-header">
+              <span class="role-panel-title">Dashboard Kepala SPPG</span>
+              <span class="role-tag" id="a1ScopeBadge">Binaan</span>
+            </div>
+            <div class="scope-switch" role="group" aria-label="Cakupan titik Kepala SPPG">
+              <button type="button" class="scope-btn is-active" data-scope-mode="assigned">SPPG Binaan Saya</button>
+              <button type="button" class="scope-btn" data-scope-mode="all">Semua Titik</button>
+            </div>
+            <div class="mini-stat-row">
+              <div class="mini-stat-box">
+                <span>Terverifikasi</span>
+                <strong id="a1VerifiedCount">0</strong>
+              </div>
+              <div class="mini-stat-box">
+                <span>Perlu Validasi</span>
+                <strong id="a1PendingCount">0</strong>
+              </div>
+            </div>
+            <div class="role-actions-grid">
+              <button type="button" id="a1ExportBtn" class="btn btn--role btn--sm">Export Laporan</button>
+              <button type="button" id="a1AuditBtn" class="btn btn--outline btn--sm">Audit Log</button>
+            </div>
+          </section>
+
+          <!-- Panel Khusus Role: ADMIN2 (Asisten Lapangan) -->
+          <section id="rolePanelAdmin2" class="role-panel role-panel--admin2 hidden">
+            <div class="section-header">
+              <span class="role-panel-title">Mode Lapangan</span>
+              <span class="role-tag">Input PM</span>
+            </div>
+            <p class="role-panel-desc">
+              Pilih titik dari peta/daftar untuk input angka PM, akurasi GPS, catatan lapangan, atau tandai perlu review.
+            </p>
+            <div class="role-actions-grid">
+              <button type="button" id="a2QueueBtn" class="btn btn--role btn--sm btn--span2">
+                Antrean <span id="a2EmptyCount">0</span> Titik Belum Ada PM
+              </button>
+              <button type="button" id="a2QuickEditBtn" class="btn btn--outline btn--sm">Quick Input PM</button>
+              <button type="button" id="a2ReviewBtn" class="btn btn--outline btn--sm">Tandai Review</button>
+            </div>
+          </section>
+
+          <!-- Panel Khusus Role: USER (Read-Only) -->
+          <section id="rolePanelUser" class="role-panel role-panel--user hidden">
+            <div class="section-header">
+              <span class="role-panel-title">Mode Pantau Menyeluruh</span>
+              <span class="role-tag">Baca-Saja</span>
+            </div>
+            <p class="role-panel-desc">
+              Anda masuk dalam mode baca-saja. Anda dapat menjelajahi peta, filter kategori, pencarian, dan detail popup tanpa akses edit atau ekspor.
+            </p>
+          </section>
+
+          <!-- Pencarian -->
+          <section class="panel-section">
+            <label for="searchInput" class="section-label">Cari Lokasi</label>
+            <div class="search-box">
+              <svg
+                class="search-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <input
+                id="searchInput"
+                type="search"
+                placeholder="Nama SPPG, sekolah, posyandu..."
+                autocomplete="off"
+              />
+              <button
+                id="searchClearBtn"
+                class="search-clear hidden"
+                type="button"
+                aria-label="Hapus pencarian"
+              >
+                &times;
+              </button>
+              <div id="searchResults" class="search-results hidden" role="listbox"></div>
+            </div>
+          </section>
+
+          <!-- Kartu Jumlah Titik per Kategori -->
+          <section class="panel-section">
+            <div class="section-header">
+              <span class="section-label">Ringkasan Titik</span>
+              <span id="totalPointsLabel" class="section-meta">Total: 0</span>
+            </div>
+            <div class="kpi-grid">
+              <button type="button" class="kpi-card kpi-card--sppg" data-card-cat="SPPG">
+                <span class="kpi-dot" aria-hidden="true"></span>
+                <span class="kpi-value" id="countSppg">0</span>
+                <span class="kpi-label">SPPG</span>
+              </button>
+              <button
+                type="button"
+                class="kpi-card kpi-card--edu"
+                data-card-cat="Satuan Pendidikan"
+              >
+                <span class="kpi-dot" aria-hidden="true"></span>
+                <span class="kpi-value" id="countEdu">0</span>
+                <span class="kpi-label">Satuan Pendidikan</span>
+              </button>
+              <button
+                type="button"
+                class="kpi-card kpi-card--posyandu"
+                data-card-cat="Posyandu"
+              >
+                <span class="kpi-dot" aria-hidden="true"></span>
+                <span class="kpi-value" id="countPosyandu">0</span>
+                <span class="kpi-label">Posyandu</span>
+              </button>
+              <button
+                type="button"
+                class="kpi-card kpi-card--lainnya"
+                data-card-cat="Lainnya"
+              >
+                <span class="kpi-dot" aria-hidden="true"></span>
+                <span class="kpi-value" id="countLainnya">0</span>
+                <span class="kpi-label">Lainnya (Review)</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Rekap Penerima Manfaat -->
+          <section class="panel-section">
+            <div class="section-header">
+              <span class="section-label">Rekap Penerima Manfaat</span>
+              <span id="pmCoverageLabel" class="section-meta">0/0 terisi</span>
+            </div>
+            <div class="pm-card">
+              <div class="pm-grid">
+                <div class="pm-stat">
+                  <span class="pm-stat-label">Balita</span>
+                  <span class="pm-stat-value" id="sumBalita">0</span>
+                </div>
+                <div class="pm-stat">
+                  <span class="pm-stat-label">Bumil</span>
+                  <span class="pm-stat-value" id="sumBumil">0</span>
+                </div>
+                <div class="pm-stat">
+                  <span class="pm-stat-label">Busui</span>
+                  <span class="pm-stat-value" id="sumBusui">0</span>
+                </div>
+                <div class="pm-stat pm-stat--total">
+                  <span class="pm-stat-label">Total PM</span>
+                  <span class="pm-stat-value" id="sumTotalPm">0</span>
+                </div>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div id="pmProgressBar" class="progress-fill" style="width: 0%"></div>
+              </div>
+              <p id="pmNote" class="pm-footnote">
+                Angka direkap dari titik yang sudah memuat data numerik PM.
+              </p>
+            </div>
+
+            <div class="alert-strip">
+              <button type="button" class="alert-chip alert-chip--review" id="jumpReviewBtn">
+                <strong id="countNeedsReview">0</strong> perlu review (tanpa nama)
+              </button>
+              <button type="button" class="alert-chip alert-chip--missing" id="jumpEmptyPmBtn">
+                <strong id="countEmptyPm">0</strong> belum ada data PM
+              </button>
+              <button type="button" class="alert-chip alert-chip--stale" id="jumpUpdateBtn">
+                <strong id="countBelumUpdate">0</strong> berstatus belum update
+              </button>
+            </div>
+          </section>
+
+          <!-- Filter Kategori -->
+          <section class="panel-section">
+            <div class="section-header">
+              <span class="section-label">Filter Kategori</span>
+              <button type="button" id="resetFiltersBtn" class="text-btn">Reset</button>
+            </div>
+            <div class="toggle-list" id="categoryToggles">
+              <label class="toggle-item">
+                <input type="checkbox" value="SPPG" checked />
+                <span class="legend-shape legend-shape--sppg" aria-hidden="true"></span>
+                <span class="toggle-name">SPPG</span>
+                <span class="toggle-count" id="toggleCountSppg">0</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" value="Satuan Pendidikan" checked />
+                <span class="legend-shape legend-shape--edu" aria-hidden="true"></span>
+                <span class="toggle-name">Satuan Pendidikan</span>
+                <span class="toggle-count" id="toggleCountEdu">0</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" value="Posyandu" checked />
+                <span class="legend-shape legend-shape--posyandu" aria-hidden="true"></span>
+                <span class="toggle-name">Posyandu</span>
+                <span class="toggle-count" id="toggleCountPosyandu">0</span>
+              </label>
+              <label class="toggle-item">
+                <input type="checkbox" value="Lainnya" checked />
+                <span class="legend-shape legend-shape--lainnya" aria-hidden="true"></span>
+                <span class="toggle-name">Lainnya</span>
+                <span class="toggle-count" id="toggleCountLainnya">0</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Filter Status Data -->
+          <section class="panel-section">
+            <span class="section-label">Status Kelengkapan Data</span>
+            <div class="chip-group" id="statusFilters" role="group" aria-label="Filter status data">
+              <button type="button" class="filter-chip is-active" data-status="all">Semua</button>
+              <button type="button" class="filter-chip" data-status="has_pm">Punya Angka PM</button>
+              <button type="button" class="filter-chip" data-status="belum_update">Belum Update</button>
+              <button type="button" class="filter-chip" data-status="needs_review">Perlu Review</button>
+              <button type="button" class="filter-chip" data-status="empty_pm">PM Kosong</button>
+            </div>
+          </section>
+
+          <!-- Daftar Lokasi -->
+          <section class="panel-section panel-section--list">
+            <div class="section-header">
+              <span class="section-label">Daftar Titik</span>
+              <span id="listCountLabel" class="section-meta">0 item</span>
+            </div>
+            <ul id="locationList" class="location-list"></ul>
+          </section>
+        </div>
+      </aside>
+
+      <!-- Area Peta ArcGIS -->
+      <main class="map-area">
+        <div id="viewDiv" class="map-view" aria-label="Peta interaktif ArcGIS"></div>
+
+        <!-- Bar Kontrol Mengambang -->
+        <div class="map-topbar">
+          <button
+            id="sidebarToggleBtn"
+            class="map-fab mobile-only"
+            type="button"
+            aria-label="Buka panel dashboard"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <span>Dashboard</span>
+          </button>
+
+          <span id="mapRolePill" class="map-role-pill">Read-Only</span>
+
+          <div class="basemap-switcher" role="group" aria-label="Pilih basemap">
+            <button
+              type="button"
+              class="basemap-btn is-active"
+              data-basemap="streets"
+            >
+              Peta Jalan
+            </button>
+            <button
+              type="button"
+              class="basemap-btn"
+              data-basemap="satellite"
+            >
+              Satelit
+            </button>
+          </div>
+        </div>
+
+        <!-- Overlay Error / Loading -->
+        <div id="mapLoading" class="map-loading">
+          <div class="spinner" aria-hidden="true"></div>
+          <span>Memuat data peta...</span>
+        </div>
+
+        <div id="mapError" class="map-error hidden" role="alert">
+          <div id="mapErrorText" class="map-error-text"></div>
+          <div class="map-error-actions">
+            <button type="button" id="mapRetryBtn" class="btn btn--sm btn--primary">Coba Lagi</button>
+            <button type="button" id="mapReloginBtn" class="btn btn--sm btn--outline">Login Ulang</button>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- ============ MODAL EDIT / TAMBAH TITIK ============ -->
+    <div id="editModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2 id="editModalTitle" class="modal-title">Edit Data Titik</h2>
+          <button type="button" class="icon-btn" data-close-modal="editModal" aria-label="Tutup">&times;</button>
+        </div>
+        <form id="editForm" class="modal-body">
+          <input type="hidden" id="editFeatureId" />
+          <input type="hidden" id="editMode" value="update" />
+
+          <div class="form-field" id="editSelectWrap">
+            <label for="editPointSelect">Pilih Titik</label>
+            <select id="editPointSelect"></select>
+          </div>
+
+          <div id="groupMasterFields" class="form-group-grid">
+            <div class="form-field form-field--span2">
+              <label for="editNama">Nama Lokasi</label>
+              <input id="editNama" type="text" placeholder="Nama lokasi" />
+            </div>
+            <div class="form-field">
+              <label for="editKategori">Kategori</label>
+              <select id="editKategori">
+                <option value="SPPG">SPPG</option>
+                <option value="Satuan Pendidikan">Satuan Pendidikan</option>
+                <option value="Posyandu">Posyandu</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="editAssignedSppg">SPPG Binaan</label>
+              <select id="editAssignedSppg"></select>
+            </div>
+            <div class="form-field">
+              <label for="editLat">Latitude</label>
+              <input id="editLat" type="number" step="any" placeholder="-7.465" />
+            </div>
+            <div class="form-field">
+              <label for="editLon">Longitude</label>
+              <input id="editLon" type="number" step="any" placeholder="112.332" />
+            </div>
+          </div>
+
+          <div class="form-section-title">Penerima Manfaat (PM)</div>
+          <div class="form-group-grid form-group-grid--3">
+            <div class="form-field">
+              <label for="editBalita">Balita</label>
+              <input id="editBalita" type="number" min="0" step="1" placeholder="Kosong" />
+            </div>
+            <div class="form-field">
+              <label for="editBumil">Bumil</label>
+              <input id="editBumil" type="number" min="0" step="1" placeholder="Kosong" />
+            </div>
+            <div class="form-field">
+              <label for="editBusui">Busui</label>
+              <input id="editBusui" type="number" min="0" step="1" placeholder="Kosong" />
+            </div>
+          </div>
+
+          <div class="form-group-grid">
+            <div class="form-field" id="groupAkurasi">
+              <label for="editAkurasi">Akurasi GPS (m)</label>
+              <input id="editAkurasi" type="number" min="0" step="any" placeholder="mis. 15" />
+            </div>
+            <div class="form-field">
+              <label for="editPmDateNote">Catatan Tanggal Data</label>
+              <input id="editPmDateNote" type="text" placeholder="mis. Data PM 28 Des 2026" />
+            </div>
+          </div>
+
+          <div id="groupFieldNotes" class="form-group-grid">
+            <div class="form-field form-field--span2">
+              <label for="editCatatanLapangan">Catatan Lapangan</label>
+              <textarea id="editCatatanLapangan" rows="2" placeholder="Hasil kunjungan / observasi lapangan..."></textarea>
+            </div>
+            <div class="form-field form-field--span2" id="groupFotoUrl">
+              <label for="editFotoUrl">URL / Referensi Foto Lapangan</label>
+              <input id="editFotoUrl" type="text" placeholder="https://... atau nama file dokumentasi" />
+            </div>
+          </div>
+
+          <div id="groupVerification" class="form-group-grid">
+            <div class="form-field">
+              <label for="editVerificationStatus">Status Verifikasi</label>
+              <select id="editVerificationStatus">
+                <option value="pending">Menunggu Validasi</option>
+                <option value="verified">Terverifikasi (Approved)</option>
+                <option value="rejected">Perlu Perbaikan (Rejected)</option>
+              </select>
+            </div>
+            <div class="form-field checkbox-field">
+              <label>
+                <input id="editDataBelumUpdate" type="checkbox" />
+                <span>Tandai Data Belum Update</span>
+              </label>
+            </div>
+            <div class="form-field form-field--span2">
+              <label for="editVerificationNote">Catatan Verifikasi</label>
+              <input id="editVerificationNote" type="text" placeholder="Catatan approval / revisi Kepala SPPG" />
+            </div>
+          </div>
+
+          <div class="form-group-grid">
+            <div class="form-field checkbox-field form-field--span2">
+              <label>
+                <input id="editNeedsReview" type="checkbox" />
+                <span>Tandai Perlu Review (<code>needs_review</code>)</span>
+              </label>
+            </div>
+            <div class="form-field form-field--span2">
+              <label for="editReviewReason">Alasan Review</label>
+              <input id="editReviewReason" type="text" placeholder="mis. Nama belum lengkap / koordinat perlu cek ulang" />
+            </div>
+          </div>
+
+          <div id="editFormError" class="login-error hidden" role="alert"></div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn--outline" data-close-modal="editModal">Batal</button>
+            <button type="submit" id="editSaveBtn" class="btn btn--primary">Simpan Perubahan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============ MODAL AUDIT LOG ============ -->
+    <div id="auditModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="auditModalTitle">
+      <div class="modal-card modal-card--wide">
+        <div class="modal-header">
+          <h2 id="auditModalTitle" class="modal-title">Audit Log Perubahan</h2>
+          <button type="button" class="icon-btn" data-close-modal="auditModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div id="auditTableWrap" class="table-wrap"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ MODAL KELOLA AKUN (SUPERADMIN) ============ -->
+    <div id="usersModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="usersModalTitle">
+      <div class="modal-card modal-card--wide">
+        <div class="modal-header">
+          <h2 id="usersModalTitle" class="modal-title">Kelola Akun &amp; Assignment Wilayah SPPG</h2>
+          <button type="button" class="icon-btn" data-close-modal="usersModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <p class="role-panel-desc" style="margin-bottom:10px">
+            Atur status aktif akun dan daftar SPPG binaan (dipisahkan koma, atau ketik <code>ALL</code>).
+          </p>
+          <div id="usersListWrap" class="users-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <!-- Env loader opsional -->
+    <script>
+      window.__APP_ENV__ = window.__APP_ENV__ || {};
+    </script>
+    <script src="/env.js" onerror="window.__APP_ENV__ = window.__APP_ENV__ || {};"></script>
+
+    <!-- ArcGIS Maps SDK for JavaScript (4.30) -->
+    <script src="https://js.arcgis.com/4.30/"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
